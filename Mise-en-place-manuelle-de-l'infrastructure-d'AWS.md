@@ -1,1 +1,0 @@
-# Mise en place manuelle de l'infrastructure d'AWS
